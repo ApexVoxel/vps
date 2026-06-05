@@ -17,10 +17,10 @@ import random
 
 # ==================== CONFIGURATION ====================
 DISCORD_TOKEN = ''                     # Your bot token
-BOT_NAME = 'SVM Panel'                 # Bot display name
-PREFIX = '!'                           # Command prefix
+BOT_NAME = 'HydraNode'                 # Bot display name
+PREFIX = '.'                           # Command prefix
 YOUR_SERVER_IP = ''                    # Public IP for port forwards
-MAIN_ADMIN_ID = '1405866008127864852'  # Your Discord ID
+MAIN_ADMIN_ID = '1489238655309582527'  # Your Discord ID
 VPS_USER_ROLE_ID = ''                  # Optional role ID (auto-created)
 DEFAULT_STORAGE_POOL = 'default'       # LXC storage pool
 LOG_CHANNEL_ID = None                  # Set to channel ID for event logging
